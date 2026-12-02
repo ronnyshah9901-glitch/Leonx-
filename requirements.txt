@@ -1,5 +1,4 @@
-cat << 'EOF' > requirements.txt
 python-telegram-bot
 pytz
-EOF
+
 
